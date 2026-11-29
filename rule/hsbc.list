@@ -24,23 +24,6 @@ DOMAIN-SUFFIX,boc.cn
 DOMAIN-SUFFIX,bochk.com.cn
 DOMAIN-SUFFIX,bocgroup.com
 
-# === A股 / 行情软件 ===
-DOMAIN-SUFFIX,eastmoney.com
-DOMAIN-SUFFIX,10jqka.com.cn
-DOMAIN-SUFFIX,hexin.cn
-DOMAIN-SUFFIX,iwencai.com
-DOMAIN-SUFFIX,thsi.cn
-DOMAIN-SUFFIX,hithink.com
-DOMAIN-SUFFIX,tdx.com.cn
-DOMAIN-SUFFIX,htsc.com
-DOMAIN-SUFFIX,htsc.com.cn
-DOMAIN-SUFFIX,htsc.com.hk
-DOMAIN-SUFFIX,htzq.com.cn
-DOMAIN-SUFFIX,zhangle.com
-DOMAIN-SUFFIX,zhangleglobal.com
-DOMAIN-SUFFIX,gtja.com
-DOMAIN-SUFFIX,htsec.com
-
 # === 富途 ===
 DOMAIN-SUFFIX,futunn.com
 DOMAIN-SUFFIX,futuq.com
