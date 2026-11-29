@@ -5,7 +5,7 @@ DOMAIN-SUFFIX,usmartsecurities.com
 DOMAIN-SUFFIX,usmartfx.com
 DOMAIN-KEYWORD,yxzq
 DOMAIN-SUFFIX,yxzq.com
-  
+
 # === 香港汇丰银行 (HSBC HK) ===
 DOMAIN-KEYWORD,hsbc
 DOMAIN-SUFFIX,hsbc.com.hk
@@ -23,3 +23,41 @@ DOMAIN-SUFFIX,bancochina.com
 DOMAIN-SUFFIX,boc.cn
 DOMAIN-SUFFIX,bochk.com.cn
 DOMAIN-SUFFIX,bocgroup.com
+
+# === A股 / 行情软件 ===
+DOMAIN-SUFFIX,eastmoney.com
+DOMAIN-SUFFIX,10jqka.com.cn
+DOMAIN-SUFFIX,hexin.cn
+DOMAIN-SUFFIX,iwencai.com
+DOMAIN-SUFFIX,thsi.cn
+DOMAIN-SUFFIX,hithink.com
+DOMAIN-SUFFIX,tdx.com.cn
+DOMAIN-SUFFIX,htsc.com
+DOMAIN-SUFFIX,htsc.com.cn
+DOMAIN-SUFFIX,htsc.com.hk
+DOMAIN-SUFFIX,htzq.com.cn
+DOMAIN-SUFFIX,zhangle.com
+DOMAIN-SUFFIX,zhangleglobal.com
+DOMAIN-SUFFIX,gtja.com
+DOMAIN-SUFFIX,htsec.com
+
+# === 富途 ===
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,futuq.com
+DOMAIN-SUFFIX,futuhk.com
+
+# === 长桥 ===
+DOMAIN-SUFFIX,longbridge.global
+DOMAIN-SUFFIX,longbridge.hk
+DOMAIN-SUFFIX,longbridgeapp.com
+DOMAIN-SUFFIX,longportapp.com
+DOMAIN-SUFFIX,longportapp.cn
+
+# === 老虎证券 ===
+DOMAIN-SUFFIX,itiger.com
+DOMAIN-SUFFIX,tigerbrokers.com
+DOMAIN-SUFFIX,tigerbrokers.com.hk
+DOMAIN-SUFFIX,tigerbrokers.com.sg
+DOMAIN-SUFFIX,tigerbrokers.com.au
+DOMAIN-SUFFIX,tigerfintech.com
+DOMAIN-SUFFIX,itigerup.com
