@@ -1,7 +1,5 @@
 name: |-
   SoundCloud
-desc: |-
-  Unlocks SoundCloud Go+ features. Hiding the Upgrade tab and the "listen without ads" badge is optional.
 icon: |-
   https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/soundcloud.png
 category: |-
@@ -9,8 +7,6 @@ category: |-
 system: |-
   iOS,iPadOS,macOS
 
-homepage: |-
-  https://github.com/devchristian1337/loon-plugins/blob/main/README.md
 date: |-
   2026-11-01
 
