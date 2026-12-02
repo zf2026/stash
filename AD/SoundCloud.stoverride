@@ -2,13 +2,18 @@ name: |-
   SoundCloud
 desc: |-
   Unlocks SoundCloud Go+ features. Hiding the Upgrade tab and the "listen without ads" badge is optional.
+category: |-
+  去广告
 icon: |-
   https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/soundcloud.png
 category: |-
-  去广告
+  SoundCloud, Premium
+openUrl: |-
+  https://loon-plugins.vercel.app
 system: |-
   iOS,iPadOS,macOS
-
+loon_version: |-
+  3.3.4(898)
 homepage: |-
   https://github.com/devchristian1337/loon-plugins/blob/main/README.md
 date: |-
@@ -34,6 +39,7 @@ http:
       type: response
       require-body: true
       timeout: 10
+
 
 script-providers:
   "SoundCloud Go+_13":
