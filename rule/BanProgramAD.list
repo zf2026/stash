@@ -1,7 +1,8 @@
-# BanAD.list加BanProgramAD.list合一
+# BanAD.list加BanProgramAD.list去重合集
 # 合集地址https://raw.githubusercontent.com/zf2026/apple/refs/heads/main/Clash/BanProgramAD.list
 # https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
 # https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+# https://raw.githubusercontent.com/zf2026/SR/refs/heads/main/Rule/FuckAds.list
 # 本碎片只包含常见广告关键字、广告联盟。无副作用，放心使用
 # 广告关键词
 DOMAIN-KEYWORD,admarvel
