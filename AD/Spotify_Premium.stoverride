@@ -1,7 +1,7 @@
 name: |-
   Spotify_Premium
 desc: |-
-  支持9.1.98--9.2.4或9.1.14及以前，会员配置、首页与播放页去广告，集成歌词补全和双语翻译
+  支持最新9.2.4，会员配置、首页与播放页去广告，集成歌词补全和双语翻译
 icon: |-
   https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png
 category: |-
