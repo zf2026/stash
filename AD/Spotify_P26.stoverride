@@ -104,4 +104,3 @@ script-providers:
   spotify-optional:
     url: 'https://raw.githubusercontent.com/zf2026/stash/refs/heads/main/script/Spotify/spotify-optional.js'
     interval: 86400
-
