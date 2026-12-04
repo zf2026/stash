@@ -1,15 +1,15 @@
 name: |-
-  Xiaohongshu
+  小红书去广告
 desc: |-
-  小红书过滤信息流推广，移除图片及视频水印
+  过滤信息流推广，移除图片及视频水印
 icon: |-
-  https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/xiaohongshu.png
+  https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1048.png
 category: |-
   去广告
 date: |-
-  2026-11-16
+  2026-12-03
 version: |-
-  2026.11.16.2
+  2026.12.03.1
 
 rules:
   - AND,((PROTOCOL,QUIC),(DOMAIN-SUFFIX,xiaohongshu.com)),REJECT
