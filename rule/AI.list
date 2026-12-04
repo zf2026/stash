@@ -1,28 +1,29 @@
-# NAME: Modern AI Rules
-# AUTHOR: zf2026
-# UPDATED: 2026-11-18
+# NAME: Modern AI Rules (Deduplicated & Reorganized)
+# AUTHOR: zf2026 (Merged & Cleaned)
+# UPDATED: 2026-12-04
 
-# > Ai General Dependencies (通用公共依赖)
+# > AI General Dependencies (通用公共依赖)
 DOMAIN,static.cloudflareinsights.com
-DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,algolia.com
+DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,algolianet.com
+DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,authkit.app
-DOMAIN-SUFFIX,arkoselabs.com
-DOMAIN-SUFFIX,clerk.com
+DOMAIN-SUFFIX,beyondwickedmapping.org
 DOMAIN-SUFFIX,clerk.accounts.dev
+DOMAIN-SUFFIX,clerk.com
+DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,cookielaw.org
 DOMAIN-SUFFIX,datadoghq.com
-DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,featureassets.org
-DOMAIN-SUFFIX,prodregistryv2.org
-DOMAIN-SUFFIX,beyondwickedmapping.org
+DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercom.com
+DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
@@ -31,8 +32,10 @@ DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,workos.com
+DOMAIN-KEYWORD,datadog
+DOMAIN-KEYWORD,sift
 
-# > OpenAI / ChatGPT / Sora
+# > OpenAI / ChatGPT / Sora / Codex
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
@@ -40,36 +43,57 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
-DOMAIN-SUFFIX,openaiusercontent.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaiusercontent.com
 DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,livekit.cloud
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN-KEYWORD,chatgpt-async-webps-prod
 DOMAIN-KEYWORD,openai
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 
-# > Google AI (Gemini / AI Studio / NotebookLM / Colab & Auth)
+# > Google AI (Gemini / AI Studio / NotebookLM / Colab / Jules / Labs)
 DOMAIN,ai.google.dev
-DOMAIN,bard-pa.googleapis.com
-DOMAIN,makersuite.google.com
-DOMAIN,accounts.google.com
-DOMAIN,oauth2.googleapis.com
-DOMAIN,notebooklm.google.com
-DOMAIN,colab.research.google.com
 DOMAIN,aiplatform.googleapis.com
-DOMAIN,cloudcode-pa.googleapis.com
-DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimaker-pa.googleapis.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
+DOMAIN,bard-pa.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,colab.research.google.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,firebaseinstallations.googleapis.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,makersuite.google.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,ai.google
 DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,bard.google.com
@@ -78,197 +102,297 @@ DOMAIN-SUFFIX,clients6.google.com
 DOMAIN-SUFFIX,colab.google
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,geminicli.com
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
+DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
 DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-KEYWORD,alkalimaker
 DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,generativelanguage
 
-# > Anthropic / Claude
+# > Google Auth (如不需要单独代理账号登录，可酌情移除)
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+
+# > Apple Intelligence / Siri AI / Private Relay & Streaming
+DOMAIN,apple-events.akamaized.net
+DOMAIN,doh.dns.apple.com
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-canary.icloud.com
+DOMAIN,mask-t.apple.dns.net
+DOMAIN,mask.apple.dns.net
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,api-siri-prod.apple.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
+DOMAIN-SUFFIX,apps.mzstatic.com
+DOMAIN-SUFFIX,bag.itunes.apple.com
+DOMAIN-SUFFIX,configuration.apple.com
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN-SUFFIX,gateway.icloud.com
+DOMAIN-SUFFIX,gdmf.apple.com
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,humb.apple.com
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask-h3.icloud.com
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mesu.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-KEYWORD,apple-relay
+
+# > Anthropic / Claude / MCP
+DOMAIN,anthropic-com.ghost.io
+DOMAIN,anthropic.auth0.com
+DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,cdn.usefathom.com
-DOMAIN-SUFFIX,anthropic.com
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.ai
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
+IP-ASN,399358,no-resolve
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve
 
 # > Microsoft Copilot
 DOMAIN,api.msn.com
 DOMAIN,assets.msn.com
 DOMAIN,copilot.microsoft.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,gateway.bingviz.microsoft.net
+DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,in.appcenter.ms
 DOMAIN,location.microsoft.com
 DOMAIN,odc.officeapps.live.com
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,r.bing.com
-DOMAIN,th.bing.com
 DOMAIN,self.events.data.microsoft.com
 DOMAIN,sydney.bing.com
+DOMAIN,th.bing.com
 DOMAIN,www.bing.com
+DOMAIN-SUFFIX,api.microsoftapp.net
+DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
 DOMAIN-SUFFIX,bing.net
 DOMAIN-SUFFIX,bingapis.com
-DOMAIN-SUFFIX,microsoftapp.net
+DOMAIN-SUFFIX,copilot-stg.com
 DOMAIN-SUFFIX,copilot.cloud.microsoft
-DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,edgeservices.bing.com
+DOMAIN-SUFFIX,microsoftapp.net
 
 # > GitHub Copilot
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-workspace.githubnext.com
 DOMAIN-SUFFIX,exp-tas.com
+DOMAIN-SUFFIX,githubcopilot.com
 
-# > Cursor
-DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,cursor.com
+# > Cursor & AI Coding / Agent Tools
+DOMAIN-SUFFIX,augmentcode.com
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,cline.bot
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,codeiumdata.com
+DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,continue.dev
 DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
-
-# > 其他编程 / Agent 工具
-DOMAIN-SUFFIX,windsurf.com
-DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,devin.ai
 DOMAIN-SUFFIX,exafunction.com
 DOMAIN-SUFFIX,kiro.dev
-DOMAIN-SUFFIX,augmentcode.com
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,marscode.com
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,tabnine.com
-DOMAIN-SUFFIX,replit.com
-DOMAIN-SUFFIX,warp.dev
-DOMAIN-SUFFIX,zed.dev
-DOMAIN-SUFFIX,cline.bot
-DOMAIN-SUFFIX,continue.dev
-DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,trae.ai
-DOMAIN-SUFFIX,devin.ai
-DOMAIN-SUFFIX,cognition.ai
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vercel.com
-DOMAIN-SUFFIX,lovable.dev
-DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,warp.dev
+DOMAIN-SUFFIX,windsurf.build
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,zed.dev
+DOMAIN-KEYWORD,diabrowser
 
-# > Perplexity & AI 搜索
+# > Perplexity & AI Search
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,browserbase.com
+DOMAIN-SUFFIX,exa.ai
+DOMAIN-SUFFIX,felo.ai
+DOMAIN-SUFFIX,firecrawl.dev
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,jina.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
-DOMAIN-SUFFIX,pplx.ai
-DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,phind.com
-DOMAIN-SUFFIX,genspark.ai
-DOMAIN-SUFFIX,felo.ai
+DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,tavily.com
-DOMAIN-SUFFIX,exa.ai
-DOMAIN-SUFFIX,jina.ai
-DOMAIN-SUFFIX,firecrawl.dev
-DOMAIN-SUFFIX,browserbase.com
+DOMAIN-SUFFIX,you.com
+DOMAIN-KEYWORD,pplx
 
 # > Meta AI
 DOMAIN,imagine.meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,atmeta.com
-DOMAIN-SUFFIX,llamameta.net
-DOMAIN-SUFFIX,llama.com
-
+DOMAIN-SUFFIX,metademolab.com
 
 # > xAI / Grok
-DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-KEYWORD,xai
 
-# > Midjourney
-DOMAIN-SUFFIX,midjourney.com
-
-# > Mistral AI
-DOMAIN-SUFFIX,mistral.ai
-
-# > DeepSeek
+# > Other Major LLMs & AI Platforms
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,ciciaicdn.com
+DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,crixet.com
 DOMAIN-SUFFIX,deepseek.com
-
-# > JetBrains AI
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,dola.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
-
-# > Hugging Face
-DOMAIN-SUFFIX,huggingface.co
-DOMAIN-SUFFIX,hf.co
-DOMAIN-SUFFIX,hf.space
-DOMAIN-SUFFIX,gradio.app
-DOMAIN-SUFFIX,gradio.live
-
-# > Poe & Dify & Manus
-DOMAIN-SUFFIX,poe.com
-DOMAIN-SUFFIX,poecdn.net
-DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net
 
-# > Muse AI
-DOMAIN,production.museai.com
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-KEYWORD,muse-ai
+# > Muse AI (含关联 Meta/Facebook 依赖)
 DOMAIN,connect.facebook.net
+DOMAIN,production.museai.com
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-KEYWORD,muse-ai
 
-# > 推理 / 模型平台 / 开发框架
+# > Hugging Face & Open Model / Dev Ecosystem
+DOMAIN-SUFFIX,gradio.app
+DOMAIN-SUFFIX,gradio.live
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co
+
+# > Inference / Model Platforms / Dev Frameworks
 DOMAIN,build.nvidia.com
 DOMAIN,integrate.api.nvidia.com
-DOMAIN-SUFFIX,groq.com
-DOMAIN-SUFFIX,together.ai
-DOMAIN-SUFFIX,openrouter.ai
-DOMAIN-SUFFIX,replicate.com
-DOMAIN-SUFFIX,fireworks.ai
-DOMAIN-SUFFIX,cerebras.ai
-DOMAIN-SUFFIX,sambanova.ai
-DOMAIN-SUFFIX,fal.ai
-DOMAIN-SUFFIX,modal.com
-DOMAIN-SUFFIX,runpod.io
-DOMAIN-SUFFIX,lightning.ai
-DOMAIN-SUFFIX,kaggle.com
-DOMAIN-SUFFIX,wandb.ai
-DOMAIN-SUFFIX,cohere.com
-DOMAIN-SUFFIX,cohere.ai
 DOMAIN-SUFFIX,ai21.com
-DOMAIN-SUFFIX,reka.ai
-DOMAIN-SUFFIX,pi.ai
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,kaggle.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,langfuse.com
+DOMAIN-SUFFIX,lightning.ai
 DOMAIN-SUFFIX,llamaindex.ai
-DOMAIN-SUFFIX,pinecone.io
 DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,modal.com
 DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,pi.ai
+DOMAIN-SUFFIX,pinecone.io
+DOMAIN-SUFFIX,reka.ai
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,runpod.io
+DOMAIN-SUFFIX,sambanova.ai
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,wandb.ai
 
-# > 图像 / 视频 / 音频 / 角色类
-DOMAIN-SUFFIX,elevenlabs.io
-DOMAIN-SUFFIX,suno.com
-DOMAIN-SUFFIX,suno.ai
-DOMAIN-SUFFIX,udio.com
-DOMAIN-SUFFIX,runwayml.com
-DOMAIN-SUFFIX,civitai.com
+# > Image / Video / Audio / Character AI
 DOMAIN-SUFFIX,character.ai
-DOMAIN-SUFFIX,stability.ai
-DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,gamma.app
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,higgsfield.ai
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,krea.ai
-DOMAIN-SUFFIX,pika.art
-DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,leonardo.ai
 DOMAIN-SUFFIX,luma.ai
-DOMAIN-SUFFIX,higgsfield.ai
-DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,synthesia.io
-DOMAIN-SUFFIX,gamma.app
+DOMAIN-SUFFIX,udio.com
 
-# > 范围很大的依赖（原文件保留；如果误伤其他服务，先删这几条）
-DOMAIN-SUFFIX,cloudflare.com
+# > Process Rules (客户端进程规则)
+PROCESS-NAME,/Applications/Antigravity.app/
+PROCESS-NAME,/Applications/ChatGPT Classic.app/
+PROCESS-NAME,/Applications/ChatGPT.app/
+PROCESS-NAME,/Applications/Claude.app/
+PROCESS-NAME,/opt/homebrew/bin/claude
+PROCESS-NAME,/opt/homebrew/bin/codex
+PROCESS-NAME,ChatGPT
+PROCESS-NAME,Claude
+PROCESS-NAME,Codex
+
+# > Broad Dependencies (范围较大的依赖；如误伤其他服务可酌情删除)
 DOMAIN-SUFFIX,amazonaws.com
 DOMAIN-SUFFIX,azureedge.net
-DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
