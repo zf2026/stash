@@ -1,5 +1,5 @@
 # NAME: Google + YouTube Rules (Merged & Deduplicated, Without GoogleCNProxyIP)
-# SOURCE: Google Rules (Fetched 2026-12-04 04:05:03 GMT+8) + YouTube (blackmatrix7)
+# SOURCE: Google Rules + YouTube (blackmatrix7)
 
 # > Google AI / Gemini / NotebookLM / Developer & Cloud APIs
 DOMAIN,ai.google.dev
@@ -490,7 +490,7 @@ DOMAIN-KEYWORD,gmail
 DOMAIN-KEYWORD,google
 DOMAIN-KEYWORD,youtube
 
-# > Ads / Analytics / Telemetry (广告、统计与埋点跟踪)
+# > Ads / Analytics / Telemetry
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
 DOMAIN,admob-cn.com
@@ -602,7 +602,7 @@ DOMAIN-SUFFIX,screenwisetrendspanel.com
 DOMAIN-SUFFIX,urchin.com
 DOMAIN-KEYWORD,recaptcha
 
-# > Regional TLDs (Scholar / Blogspot / Google / YouTube 国家与地区域名)
+# > Regional TLDs
 DOMAIN,scholar.google.ae
 DOMAIN,scholar.google.at
 DOMAIN,scholar.google.be
