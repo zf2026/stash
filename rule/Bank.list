@@ -1,382 +1,112 @@
-# ============================================================
-# Bank.list — 默认 DIRECT）
-# 格式：classical（behavior: classical, format: text）
+# Bank.list - 中国内地及香港银行,默认 DIRECT
+# 格式:behavior: classical, format: text
 
-# ============================================================
-
-# === ABC 农业银行 ===
+# === 农业银行 ABC ===
 DOMAIN-SUFFIX,95599.cn
-DOMAIN-SUFFIX,abc-studios.com
-DOMAIN-SUFFIX,abc.com
 DOMAIN-SUFFIX,abchina.com
-DOMAIN-SUFFIX,abcnews.com
-DOMAIN-SUFFIX,bscabank.com
-DOMAIN-SUFFIX,edgedatg.com
-DOMAIN-SUFFIX,go.com
 DOMAIN-SUFFIX,openaboc.cn
 DOMAIN-SUFFIX,openaboc.com
 DOMAIN-SUFFIX,openaboc.com.cn
 
-# === CCB 建设银行 ===
-DOMAIN-SUFFIX,ccb-life.com.cn
+# === 建设银行 CCB ===
 DOMAIN-SUFFIX,ccb.cn
 DOMAIN-SUFFIX,ccb.com
 DOMAIN-SUFFIX,ccb.com.cn
-DOMAIN-SUFFIX,ccbcos.com
-DOMAIN-SUFFIX,ccbfund.cn
-DOMAIN-SUFFIX,ccbfund.com
-DOMAIN-SUFFIX,ccbfund.com.cn
-DOMAIN-SUFFIX,ccbfutures.cn
-DOMAIN-SUFFIX,ccbfutures.com
-DOMAIN-SUFFIX,ccbhome.cn
-DOMAIN-SUFFIX,ccbhome.net
 DOMAIN-SUFFIX,ccbintl.com.hk
-DOMAIN-SUFFIX,ccbleasing.com
-DOMAIN-SUFFIX,ccblife-test.com.cn
-DOMAIN-SUFFIX,ccbseoul.com
-DOMAIN-SUFFIX,ccbtrust.com.cn
-DOMAIN-SUFFIX,ccbxt.com
 
-# === BOC 中国银行 ===
+# === 中国银行 BOC / 中银香港 BOCHK ===
 DOMAIN-SUFFIX,bank-of-china.com
 DOMAIN-SUFFIX,bankofchina.com
 DOMAIN-SUFFIX,boc.cn
-DOMAIN-SUFFIX,bocamchina.com
-DOMAIN-SUFFIX,bocaviation.com
-DOMAIN-SUFFIX,boccfc.cc
-DOMAIN-SUFFIX,boccfc.cn
-DOMAIN-SUFFIX,bocfullertonbank.com
-DOMAIN-SUFFIX,bocgi.com
-DOMAIN-SUFFIX,bocgins.com
 DOMAIN-SUFFIX,bochk.com
 DOMAIN-SUFFIX,bochkonline.com
-DOMAIN-SUFFIX,bocichina.cn
-DOMAIN-SUFFIX,bocichina.com
-DOMAIN-SUFFIX,bocichina.com.cn
-DOMAIN-SUFFIX,bocifunds.cn
-DOMAIN-SUFFIX,bocifunds.com
-DOMAIN-SUFFIX,bocifunds.com.cn
-DOMAIN-SUFFIX,bocigroup.com
-DOMAIN-SUFFIX,bocim.com
-DOMAIN-SUFFIX,bocservices.com.cn
-DOMAIN-SUFFIX,ftcwifi.com
 
-# === CMB 招商银行 ===
-DOMAIN-SUFFIX,8008205555.cn
-DOMAIN-SUFFIX,8008205555.com
-DOMAIN-SUFFIX,bbf.org.cn
-DOMAIN-SUFFIX,bjsbnet.com
-DOMAIN-SUFFIX,chndoi.cn
-DOMAIN-SUFFIX,chndoi.com
-DOMAIN-SUFFIX,chndoi.com.cn
-DOMAIN-SUFFIX,chndoi.net
-DOMAIN-SUFFIX,chndoi.org
-DOMAIN-SUFFIX,cignacmb-ipmi.com
-DOMAIN-SUFFIX,cignacmb.com
-DOMAIN-SUFFIX,cignacmbamc.com
-DOMAIN-SUFFIX,cmb-leasing.com
+# === 招商银行 CMB / 招商永隆 ===
+DOMAIN-SUFFIX,95555.com
 DOMAIN-SUFFIX,cmbchina.biz
 DOMAIN-SUFFIX,cmbchina.cn
 DOMAIN-SUFFIX,cmbchina.com
-DOMAIN-SUFFIX,cmbi.com.hk
 DOMAIN-SUFFIX,cmbimg.cn
 DOMAIN-SUFFIX,cmbimg.com
-DOMAIN-SUFFIX,cmbt.cn
-DOMAIN-SUFFIX,cmbuat.com
-DOMAIN-SUFFIX,cmburl.cn
 DOMAIN-SUFFIX,cmbwinglungbank.com
-DOMAIN-SUFFIX,cmf.biz
-DOMAIN-SUFFIX,cmf.ltd
-DOMAIN-SUFFIX,cmfchina.com
-DOMAIN-SUFFIX,cmfunds.cn
-DOMAIN-SUFFIX,cnki.net
-DOMAIN-SUFFIX,cnkidoi.cn
-DOMAIN-SUFFIX,cnkidoi.com
-DOMAIN-SUFFIX,cnkidoi.net
-DOMAIN-SUFFIX,cnkidoi.org
-DOMAIN-SUFFIX,joying.com
-DOMAIN-SUFFIX,test-cignacmb.com
-DOMAIN-SUFFIX,wuxizazhi.cn
-DOMAIN-SUFFIX,wuxizazhi.com
-DOMAIN-SUFFIX,wuxizazhi.com.cn
-DOMAIN-SUFFIX,wuxizazhi.net
-DOMAIN-SUFFIX,wuxizazhi.net.cn
 
-# === ICBC 中国工商银行 ===
+# === 工商银行 ICBC / 工银亚洲 ===
 DOMAIN-SUFFIX,95588.com
 DOMAIN-SUFFIX,95588.com.cn
-DOMAIN-SUFFIX,dccnet.com.cn
-DOMAIN-SUFFIX,icbc
-DOMAIN-SUFFIX,icbc-at.com
-DOMAIN-SUFFIX,icbc-cz.com
-DOMAIN-SUFFIX,icbc-ltd.com
-DOMAIN-SUFFIX,icbc-uk.com
-DOMAIN-SUFFIX,icbc-us.com
-DOMAIN-SUFFIX,icbc.ae
-DOMAIN-SUFFIX,icbc.be
-DOMAIN-SUFFIX,icbc.co.id
-DOMAIN-SUFFIX,icbc.co.jp
-DOMAIN-SUFFIX,icbc.co.kr
-DOMAIN-SUFFIX,icbc.co.nl
-DOMAIN-SUFFIX,icbc.com.au
 DOMAIN-SUFFIX,icbc.com.cn
-DOMAIN-SUFFIX,icbc.com.es
-DOMAIN-SUFFIX,icbc.com.kh
-DOMAIN-SUFFIX,icbc.com.kw
-DOMAIN-SUFFIX,icbc.com.la
-DOMAIN-SUFFIX,icbc.com.mm
 DOMAIN-SUFFIX,icbc.com.mo
-DOMAIN-SUFFIX,icbc.com.mx
-DOMAIN-SUFFIX,icbc.com.pe
-DOMAIN-SUFFIX,icbc.com.pk
-DOMAIN-SUFFIX,icbc.com.qa
-DOMAIN-SUFFIX,icbc.com.sg
-DOMAIN-SUFFIX,icbc.com.vn
-DOMAIN-SUFFIX,icbc.de
-DOMAIN-SUFFIX,icbc.eu
-DOMAIN-SUFFIX,icbc.lu
-DOMAIN-SUFFIX,icbcalmaty.kz
+DOMAIN-SUFFIX,icbc-ltd.com
 DOMAIN-SUFFIX,icbcasia.com
-DOMAIN-SUFFIX,icbcbr.com.br
-DOMAIN-SUFFIX,icbccs.com.cn
-DOMAIN-SUFFIX,icbccstz.com.cn
 DOMAIN-SUFFIX,icbci.com.hk
-DOMAIN-SUFFIX,icbcina.com
-DOMAIN-SUFFIX,icbcindia.com
-DOMAIN-SUFFIX,icbcit.com
-DOMAIN-SUFFIX,icbclondon.com
-DOMAIN-SUFFIX,icbcmanila.com.cn
-DOMAIN-SUFFIX,icbcme.ae
-DOMAIN-SUFFIX,icbcmoscow.ru
-DOMAIN-SUFFIX,icbcmy.com
-DOMAIN-SUFFIX,icbcnz.com
-DOMAIN-SUFFIX,icbcpanama.com
-DOMAIN-SUFFIX,icbcparis.fr
-DOMAIN-SUFFIX,icbcpl.com
-DOMAIN-SUFFIX,icbcstandard.com
-DOMAIN-SUFFIX,icbcstandardbank.com
-DOMAIN-SUFFIX,icbcstandardresources.com
-DOMAIN-SUFFIX,icbcstandardsecurities.com
-DOMAIN-SUFFIX,icbcswiss.com
-DOMAIN-SUFFIX,icbcthai.com
-DOMAIN-SUFFIX,icbkfs.com
-DOMAIN-SUFFIX,icbkus.com
 
-# === CEB 光大银行 ===
+# === 交通银行 BOCOM / 交银香港 ===
+DOMAIN-SUFFIX,95559.com.cn
+DOMAIN-SUFFIX,bankcomm.com
+DOMAIN-SUFFIX,bankcomm.com.mo
+DOMAIN-SUFFIX,bocomhk.com
+
+# === 邮储银行 PSBC ===
+DOMAIN-SUFFIX,95580.net
+DOMAIN-SUFFIX,psbc.com
+
+# === 中信银行 CITIC / 中信银行(国际) ===
+DOMAIN-SUFFIX,citicbank.cn
+DOMAIN-SUFFIX,citicbank.com
+DOMAIN-SUFFIX,citicbank.com.cn
+DOMAIN-SUFFIX,cncbinternational.com
+
+# === 光大银行 CEB ===
 DOMAIN-SUFFIX,cebbank.com
-DOMAIN-SUFFIX,ceblease.com
-DOMAIN-SUFFIX,eb-ind.com
-DOMAIN-SUFFIX,ebasset.com
 DOMAIN-SUFFIX,ebchina.com
-DOMAIN-SUFFIX,ebchinaintl.com
-DOMAIN-SUFFIX,ebf.com.cn
-DOMAIN-SUFFIX,ebfcn.com
-DOMAIN-SUFFIX,ebfortune.com
-DOMAIN-SUFFIX,ebscn-am.com
-DOMAIN-SUFFIX,ebscn.com
-DOMAIN-SUFFIX,ebtrust.com
-DOMAIN-SUFFIX,everbright.com
-DOMAIN-SUFFIX,secec.com
-DOMAIN-SUFFIX,sunlife-everbright.com
 
-# === CGB 广发银行 ===
+# === 广发银行 CGB ===
 DOMAIN-SUFFIX,95508.com
 DOMAIN-SUFFIX,cgbchina.cn
 DOMAIN-SUFFIX,cgbchina.com.cn
 DOMAIN-SUFFIX,gdb.com.cn
 
-# === BOCOM 交通银行 ===
-DOMAIN-SUFFIX,95559.com.cn
-DOMAIN-SUFFIX,95559.sh.cn
-DOMAIN-SUFFIX,bankcomm.com
-DOMAIN-SUFFIX,bankcomm.com.au
-DOMAIN-SUFFIX,bankcomm.com.mo
-DOMAIN-SUFFIX,bankcomm.com.tw
+# === 其他内地银行 ===
+DOMAIN-SUFFIX,bankofbeijing.com.cn
+DOMAIN-SUFFIX,bosc.cn
+DOMAIN-SUFFIX,cib.com.cn
+DOMAIN-SUFFIX,cmbc.com.cn
+DOMAIN-SUFFIX,czbank.com
+DOMAIN-SUFFIX,hxb.com.cn
+DOMAIN-SUFFIX,mybank.cn
+DOMAIN-SUFFIX,nbcb.com.cn
+DOMAIN-SUFFIX,pingan.com
+DOMAIN-SUFFIX,pingan.com.cn
+DOMAIN-SUFFIX,spdb.com.cn
+DOMAIN-SUFFIX,webank.com
 
-# === Citic 中信银行 ===
-DOMAIN-SUFFIX,cfc108.com
-DOMAIN-SUFFIX,chinaamc.com
-DOMAIN-SUFFIX,citic
-DOMAIN-SUFFIX,citic-prudential.com.cn
-DOMAIN-SUFFIX,citic.com
-DOMAIN-SUFFIX,citicbank.cn
-DOMAIN-SUFFIX,citicbank.com
-DOMAIN-SUFFIX,citicbank.com.cn
-DOMAIN-SUFFIX,citicbank.net
-DOMAIN-SUFFIX,citicbank.net.cn
-DOMAIN-SUFFIX,citicbank.org
-DOMAIN-SUFFIX,citicbank.org.cn
-DOMAIN-SUFFIX,citiccapital.com
-DOMAIN-SUFFIX,citicgroup.com.cn
-DOMAIN-SUFFIX,citiciam.com
-DOMAIN-SUFFIX,citicifh.com
-DOMAIN-SUFFIX,citicprufunds.com.cn
-DOMAIN-SUFFIX,citics.com
-DOMAIN-SUFFIX,citics.com.hk
-DOMAIN-SUFFIX,citicsf.com
-DOMAIN-SUFFIX,clsa.com
-DOMAIN-SUFFIX,cncbinternational.com
-DOMAIN-SUFFIX,csc108.com
-DOMAIN-SUFFIX,csci.hk
-DOMAIN-SUFFIX,ecitic.com
-DOMAIN-SUFFIX,ecitic.net
-DOMAIN-SUFFIX,xn--fiq64b
-DOMAIN-SUFFIX,集团.中信
-
-# === PSBC 中国邮政储蓄银行 ===
-DOMAIN-SUFFIX,95580.net
-DOMAIN-SUFFIX,psbc.com
-DOMAIN-SUFFIX,psbcoa.com.cn
-
-# === UnionPay 中国银联 ===
+# === 银联 UnionPay ===
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,95516.net
-DOMAIN-SUFFIX,airepay.net
-DOMAIN-SUFFIX,chinapay.cn
 DOMAIN-SUFFIX,chinapay.com
-DOMAIN-SUFFIX,chinapayhongkong.com
 DOMAIN-SUFFIX,chinaums.com
-DOMAIN-SUFFIX,chinaunionpay.com
-DOMAIN-SUFFIX,chinaunionpay.com.cn
-DOMAIN-SUFFIX,chinaunionpay.net
-DOMAIN-SUFFIX,cup.com.cn
-DOMAIN-SUFFIX,cup62.cn
 DOMAIN-SUFFIX,unionpay.com
-DOMAIN-SUFFIX,unionpay.net
-DOMAIN-SUFFIX,unionpayintl.cn
 DOMAIN-SUFFIX,unionpayintl.com
-DOMAIN-SUFFIX,unionpaysecure.com
-DOMAIN-SUFFIX,銀聯電子.cn
-DOMAIN-SUFFIX,銀聯電子.中国
-DOMAIN-SUFFIX,銀聯電子.中國
-DOMAIN-SUFFIX,銀聯電子.公司
-DOMAIN-SUFFIX,銀聯電子.公司.cn
-DOMAIN-SUFFIX,銀聯電子.網絡.cn
-DOMAIN-SUFFIX,銀聯電子.网络
-DOMAIN-SUFFIX,銀聯電子.网络.cn
-DOMAIN-SUFFIX,銀聯電子支付.cn
-DOMAIN-SUFFIX,銀聯電子支付.中国
-DOMAIN-SUFFIX,銀聯電子支付.中國
-DOMAIN-SUFFIX,銀聯電子支付.公司
-DOMAIN-SUFFIX,銀聯電子支付.公司.cn
-DOMAIN-SUFFIX,銀聯電子支付.網絡.cn
-DOMAIN-SUFFIX,銀聯電子支付.网络
-DOMAIN-SUFFIX,銀聯電子支付.网络.cn
-DOMAIN-SUFFIX,银联电子.biz
-DOMAIN-SUFFIX,银联电子.com
-DOMAIN-SUFFIX,银联电子.net
-DOMAIN-SUFFIX,银联电子.中國
-DOMAIN-SUFFIX,银联电子.公司
-DOMAIN-SUFFIX,银联电子.公司.cn
-DOMAIN-SUFFIX,银联电子.網絡.cn
-DOMAIN-SUFFIX,银联电子.网络
-DOMAIN-SUFFIX,银联电子.网络.cn
-DOMAIN-SUFFIX,银联电子支付.biz
-DOMAIN-SUFFIX,银联电子支付.cn
-DOMAIN-SUFFIX,银联电子支付.com
-DOMAIN-SUFFIX,银联电子支付.net
-DOMAIN-SUFFIX,银联电子支付.中国
-DOMAIN-SUFFIX,银联电子支付.中國
-DOMAIN-SUFFIX,银联电子支付.公司
-DOMAIN-SUFFIX,银联电子支付.公司.cn
-DOMAIN-SUFFIX,银联电子支付.網絡.cn
-DOMAIN-SUFFIX,银联电子支付.网络
-DOMAIN-SUFFIX,银联电子支付.网络.cn
 
-# === Hsbc 汇丰银行 ===
-DOMAIN-SUFFIX,hsbc
-DOMAIN-SUFFIX,hsbc-alternatives.de
-DOMAIN-SUFFIX,hsbc-transactionservices.de
-DOMAIN-SUFFIX,hsbc-zertifikate.de
-DOMAIN-SUFFIX,hsbc.ae
-DOMAIN-SUFFIX,hsbc.am
-DOMAIN-SUFFIX,hsbc.bm
-DOMAIN-SUFFIX,hsbc.ca
-DOMAIN-SUFFIX,hsbc.co.id
-DOMAIN-SUFFIX,hsbc.co.in
-DOMAIN-SUFFIX,hsbc.co.jp
-DOMAIN-SUFFIX,hsbc.co.kr
-DOMAIN-SUFFIX,hsbc.co.mu
-DOMAIN-SUFFIX,hsbc.co.nz
-DOMAIN-SUFFIX,hsbc.co.th
-DOMAIN-SUFFIX,hsbc.co.uk
+# === 汇丰 HSBC(内地 / 香港 / 澳门) ===
 DOMAIN-SUFFIX,hsbc.com
-DOMAIN-SUFFIX,hsbc.com.ar
-DOMAIN-SUFFIX,hsbc.com.au
-DOMAIN-SUFFIX,hsbc.com.bd
-DOMAIN-SUFFIX,hsbc.com.bh
-DOMAIN-SUFFIX,hsbc.com.br
 DOMAIN-SUFFIX,hsbc.com.cn
-DOMAIN-SUFFIX,hsbc.com.eg
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsbc.com.mo
-DOMAIN-SUFFIX,hsbc.com.mt
-DOMAIN-SUFFIX,hsbc.com.mx
-DOMAIN-SUFFIX,hsbc.com.my
-DOMAIN-SUFFIX,hsbc.com.ph
-DOMAIN-SUFFIX,hsbc.com.sg
-DOMAIN-SUFFIX,hsbc.com.tr
-DOMAIN-SUFFIX,hsbc.com.tw
-DOMAIN-SUFFIX,hsbc.com.uy
-DOMAIN-SUFFIX,hsbc.com.vn
-DOMAIN-SUFFIX,hsbc.de
-DOMAIN-SUFFIX,hsbc.fr
-DOMAIN-SUFFIX,hsbc.lk
-DOMAIN-SUFFIX,hsbc.net
-DOMAIN-SUFFIX,hsbc.uk
-DOMAIN-SUFFIX,hsbcamanah.com.my
-DOMAIN-SUFFIX,hsbcinnovationbanking.com
-DOMAIN-SUFFIX,hsbcinsurance.com.cn
 DOMAIN-SUFFIX,hsbcnet.com
-DOMAIN-SUFFIX,hsbcprivatebank.com
+DOMAIN-SUFFIX,hsbcinsurance.com.cn
 DOMAIN-SUFFIX,hsbcqh.com.cn
-DOMAIN-SUFFIX,hsbctrinkaus.de
 DOMAIN-SUFFIX,vv1865.com
 
-# === Standardchartered 渣打银行 ===
-DOMAIN,standchartbank.sc.omtrdc.net
-DOMAIN,standchartbank.tt.omtrdc.net
+# === 香港其他银行 ===
+DOMAIN-SUFFIX,chbank.com
+DOMAIN-SUFFIX,citibank.com.hk
+DOMAIN-SUFFIX,dahsing.com
+DOMAIN-SUFFIX,dbs.com.hk
+DOMAIN-SUFFIX,hangseng.com
+DOMAIN-SUFFIX,hkbea-cyberbanking.com
+DOMAIN-SUFFIX,hkbea.com
+DOMAIN-SUFFIX,hkicl.com.hk
+DOMAIN-SUFFIX,livibank.com
+DOMAIN-SUFFIX,mox.com
 DOMAIN-SUFFIX,sc.com
-DOMAIN-SUFFIX,standardchartered.com
-
-# === Raiffeisenbank Raiffeisen银行 ===
-DOMAIN-SUFFIX,aval.ua
-DOMAIN-SUFFIX,priorbank.by
-DOMAIN-SUFFIX,raiffeisen-kosovo.com
-DOMAIN-SUFFIX,raiffeisen-media.ru
-DOMAIN-SUFFIX,raiffeisen.al
-DOMAIN-SUFFIX,raiffeisen.hu
-DOMAIN-SUFFIX,raiffeisen.ro
-DOMAIN-SUFFIX,raiffeisen.ru
-DOMAIN-SUFFIX,raiffeisen.ua
-DOMAIN-SUFFIX,raiffeisenbank.ba
-DOMAIN-SUFFIX,raiffeisenbank.rs
-DOMAIN-SUFFIX,rb.cz
-DOMAIN-SUFFIX,rba.hr
-DOMAIN-SUFFIX,rbinternational.com
-DOMAIN-SUFFIX,rzb.at
-DOMAIN-SUFFIX,tatrabanka.sk
-
-# === Otpbank OTP银行 ===
-DOMAIN-SUFFIX,ckb.me
-DOMAIN-SUFFIX,dskbank.bg
-DOMAIN-SUFFIX,ipotekabank.uz
-DOMAIN-SUFFIX,mobiasbanca.md
-DOMAIN-SUFFIX,otpbank.al
-DOMAIN-SUFFIX,otpbank.com.ua
-DOMAIN-SUFFIX,otpbank.hu
-DOMAIN-SUFFIX,otpbank.ru
-DOMAIN-SUFFIX,otpbanka.hr
-DOMAIN-SUFFIX,otpbanka.rs
-DOMAIN-SUFFIX,otpbanka.si
-DOMAIN-SUFFIX,otpgroup.info
-
-# === Fibank FIBank银行 ===
-DOMAIN-SUFFIX,fibank.bg
-DOMAIN-SUFFIX,meawallet.app
-DOMAIN-SUFFIX,myfin.bg
-
-# === N26 N26银行 ===
-DOMAIN-SUFFIX,n26.com
-DOMAIN-SUFFIX,number26.de
-DOMAIN-SUFFIX,tech26.de
+DOMAIN-SUFFIX,standardchartered.com.hk
