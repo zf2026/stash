@@ -3,11 +3,16 @@
 
 # > Google AI / Gemini / NotebookLM / Developer & Cloud APIs
 DOMAIN,ai.google.dev
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,android.googlesource.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
@@ -53,6 +58,7 @@ DOMAIN,tools.google.com
 DOMAIN,update.crashlytics.com
 DOMAIN,update.googleapis.com
 DOMAIN,wear.googleapis.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
@@ -130,6 +136,8 @@ DOMAIN-SUFFIX,godoc.org
 DOMAIN-SUFFIX,golang.com
 DOMAIN-SUFFIX,golang.net
 DOMAIN-SUFFIX,golang.org
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,googlesource.com
 DOMAIN-SUFFIX,gridaware.app
 DOMAIN-SUFFIX,gsrc.io
@@ -169,6 +177,8 @@ DOMAIN-SUFFIX,sheets.new
 DOMAIN-SUFFIX,slides.new
 DOMAIN-SUFFIX,solveforx.com
 DOMAIN-SUFFIX,stadia.dev
+DOMAIN-SUFFIX,studywatchbyverily.com
+DOMAIN-SUFFIX,studywatchbyverily.org
 DOMAIN-SUFFIX,tensorflow.org
 DOMAIN-SUFFIX,tfhub.dev
 DOMAIN-SUFFIX,v8.dev
@@ -221,6 +231,7 @@ DOMAIN,g1.gstatic.com
 DOMAIN,g2.gstatic.com
 DOMAIN,g3.gstatic.com
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
+DOMAIN,gstatic-cn.com
 DOMAIN,gtm.oasisfeng.com
 DOMAIN,i.pki.goog
 DOMAIN,mtalk-dev.google.com
@@ -256,6 +267,9 @@ DOMAIN-SUFFIX,1ucrs.com
 DOMAIN-SUFFIX,265.com
 DOMAIN-SUFFIX,466453.com
 DOMAIN-SUFFIX,actifio.com
+DOMAIN-SUFFIX,appbridge.ca
+DOMAIN-SUFFIX,appbridge.io
+DOMAIN-SUFFIX,appbridge.it
 DOMAIN-SUFFIX,apture.com
 DOMAIN-SUFFIX,asp-cc.com
 DOMAIN-SUFFIX,autodraw.com
@@ -394,6 +408,8 @@ DOMAIN-SUFFIX,on2.com
 DOMAIN-SUFFIX,onefifteen.net
 DOMAIN-SUFFIX,onefifteen.org
 DOMAIN-SUFFIX,oneworldmanystories.com
+DOMAIN-SUFFIX,pagespeedmobilizer.com
+DOMAIN-SUFFIX,pageview.mobi
 DOMAIN-SUFFIX,panoramio.com
 DOMAIN-SUFFIX,partylikeits1986.org
 DOMAIN-SUFFIX,picasa.com
@@ -984,6 +1000,7 @@ DOMAIN-SUFFIX,youtube.com.by
 DOMAIN-SUFFIX,youtube.com.co
 DOMAIN-SUFFIX,youtube.com.do
 DOMAIN-SUFFIX,youtube.com.ec
+DOMAIN-SUFFIX,youtube.com.ee
 DOMAIN-SUFFIX,youtube.com.eg
 DOMAIN-SUFFIX,youtube.com.es
 DOMAIN-SUFFIX,youtube.com.gh
@@ -1093,21 +1110,3 @@ IP-CIDR,173.194.0.0/16,no-resolve
 IP-CIDR,216.73.80.0/20,no-resolve
 IP-CIDR,74.125.0.0/16,no-resolve
 IP-CIDR6,2620:120:e000::/40,no-resolve
-# Google Rules - Fetched on 2026-12-13 15:52:36 GMT+8
-DOMAIN,aicode.clients.google.com
-DOMAIN,aicode.clients6.google.com
-DOMAIN,alkalicore-pa.clients.google.com
-DOMAIN,alkalimakersuite-pa.clients.google.com
-DOMAIN,antigravity.static.usercontent.goog
-DOMAIN,gstatic-cn.com
-DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
-DOMAIN-SUFFIX,appbridge.ca
-DOMAIN-SUFFIX,appbridge.io
-DOMAIN-SUFFIX,appbridge.it
-DOMAIN-SUFFIX,googleapis.cn
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,pagespeedmobilizer.com
-DOMAIN-SUFFIX,pageview.mobi
-DOMAIN-SUFFIX,studywatchbyverily.com
-DOMAIN-SUFFIX,studywatchbyverily.org
-DOMAIN-SUFFIX,youtube.com.ee
