@@ -1,13 +1,13 @@
 name: |-
   Spotify_Premium
 desc: |-
-  支持最新9.2.8，会员配置、首页与播放页去广告，集成歌词补全和双语翻译
+  支持最新9.2.6，会员配置、首页与播放页去广告，集成歌词补全和双语翻译
 icon: |-
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Spotify.svg
+  https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png
 category: |-
   去广告
 date: |-
-  2026-12-12
+  2026-12-02
 version: |-
   2026.12.02.1
 arguments-desc: |-
