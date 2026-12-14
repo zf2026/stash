@@ -1,7 +1,7 @@
 name: |-
-  Spotify_P26
+  Spotify
 desc: |-
-  删除 Spotify 广告并解锁一些高级功能。无法将音频质量设置为非常高。
+  删除 Spotify 广告并解锁一些高级功能。无法将音频质量设置为非常高。(原作者：devchristian1337)
 icon: |-
   https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Spotify.svg
 category: |-
